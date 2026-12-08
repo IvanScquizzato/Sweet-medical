@@ -1,0 +1,12 @@
+.gestion-servicios-container {
+    padding: 24px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+@media (max-width: 576px) {
+    .gestion-servicios-container {
+        padding: 12px;
+    }
+}

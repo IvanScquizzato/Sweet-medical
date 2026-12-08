@@ -1,0 +1,14 @@
+.filtro-opcion{
+    width: 100%;
+    background-color:  rgb(248 250 252);
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.filtro-opcion.ant-select .ant-select-selector,
+.filtro-opcion.ant-select .ant-select-selection-item,
+.filtro-opcion.ant-select.ant-select-show-search .ant-select-selection-search-input,
+.filtro-opcion .ant-picker,
+.filtro-opcion .ant-picker-input > input {
+    cursor: pointer;
+}

@@ -1,0 +1,79 @@
+.home-container {
+  padding: 24px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.home-card-link {
+  display: block;
+  height: 100%;
+}
+
+.home-card-link .ant-card {
+  height: 100%;
+  transition:
+    box-shadow 0.2s,
+    transform 0.2s;
+}
+
+.home-card-link:hover .ant-card {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.home-card-icon {
+  font-size: 32px;
+  color: rgb(166, 35, 35);
+  margin-bottom: 12px;
+}
+
+@media (max-width: 576px) {
+  .home-container {
+    padding: 12px;
+  }
+}
+
+/*------------------------------------------------------------*/
+.ant-layout-sider {
+  background-color: rgb(166, 35, 35);
+}
+
+.ant-menu-dark {
+  background-color: rgb(166, 35, 35);
+}
+
+.ant-menu-dark .ant-menu-item {
+  color: rgb(255, 255, 255);
+}
+
+.ant-menu-dark .ant-menu-item .anticon {
+  color: rgb(255, 255, 255);
+}
+
+.ant-menu-dark .ant-menu-item-selected {
+  background-color: rgb(139, 30, 30);
+  color: rgb(255, 255, 255);
+}
+
+.ant-menu-dark .ant-menu-item-selected .anticon {
+  color: rgb(255, 255, 255);
+}
+
+.ant-layout-sider-trigger {
+  background-color: rgb(122, 24, 24);
+  color: rgb(255, 255, 255);
+}
+
+.ant-layout-sider-trigger:hover {
+  background-color: rgb(101, 21, 21);
+}
+
+.ant-layout .ant-layout-sider .ant-layout-sider-trigger {
+  background: rgb(122, 24, 24);
+  color: rgb(255, 255, 255);
+}
+
+.ant-layout .ant-layout-sider .ant-layout-sider-trigger:hover {
+  background: rgb(101, 21, 21);
+}

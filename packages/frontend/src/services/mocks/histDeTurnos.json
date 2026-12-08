@@ -1,0 +1,14 @@
+[
+    {
+        "estado": "RESERVADO",
+        "fecha": "2026-06-13T04:30:32.013Z",
+        "motivo": "Reserva de Paciente",
+        "_id": "6a2cdce878890cfe5023f5d4"
+    },
+    {
+        "estado": "CANCELADO",
+        "fecha": "2026-06-13T04:31:11.875Z",
+        "motivo": "Chipi",
+        "_id": "6a2cdd0fcac41e58ed67328c"
+    }
+]

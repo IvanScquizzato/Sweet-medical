@@ -1,0 +1,12 @@
+import { BadRequestError } from '../errors/AppError.js';
+
+export const validate = (schema, source = 'body') => {
+  return (req, res, next) => {
+    try {
+      req[source] = schema.parse(req[source]);
+      next();
+    } catch (error) {
+      next(error);
+    }
+  };
+};

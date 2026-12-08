@@ -1,0 +1,66 @@
+.turno-card-historial {
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.turno-card-historial:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.turno-medico {
+    font-size: 16px;
+    margin-bottom: 8px !important;
+}
+
+.turno-sede {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 12px 0;
+    font-size: 14px;
+    color: rgb(100 116 139);
+}
+
+.turno-sede-texto {
+    font-weight: 600;
+}
+
+.turno-precio {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid #f0f0f0;
+}
+
+.turno-cobertura {
+    margin-left: 8px;
+}
+
+.turno-motivo-cancelacion {
+    margin-top: 12px;
+    padding: 8px 10px;
+    background-color: rgb(255 77 79 / 0.06);
+    border: 1px solid rgb(255 77 79 / 0.2);
+    border-radius: 4px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.turno-card-historial-servicios {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.turno-card-historial-servicios-texto {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  min-width: 0;
+}
+
+.turno-card-historial-estado {
+  margin-left: auto;
+  flex-shrink: 0;
+}

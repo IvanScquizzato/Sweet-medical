@@ -1,0 +1,21 @@
+
+.preseleccion{
+    background-color: aliceblue;
+    height: fit-content;
+    border-radius: 20px;
+    background-color: rgb(255 255 255);
+    grid-row: 1;
+    grid-column: 2;
+    width: 100%;
+}
+
+.lista-preseleccionados{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.preseleccion-total{
+    font-family: var(--var-font-black-family);
+    font-weight: var(--var-font-black-weight);
+}
+

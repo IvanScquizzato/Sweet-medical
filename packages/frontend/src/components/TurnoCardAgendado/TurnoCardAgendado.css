@@ -1,0 +1,34 @@
+.turno-card-agendado {
+  width: 100%;
+  height: 100%;
+}
+
+.turno-card-agendado:hover {
+  border: 1px rgb(211, 209, 209) solid;
+}
+
+.turno-card-agendado-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.turno-card-agendado-fecha {
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  font-weight: 600;
+  color: rgb(100 116 139);
+  font-size: 0.8rem;
+}
+
+.turno-card-agendado-sede {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.turno-card-agendado-precio {
+  margin-top: 10px;
+}

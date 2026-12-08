@@ -1,0 +1,208 @@
+{
+    "turnos": [
+        {
+            "turnoId": "6a2c749f159144e92f327a6e",
+            "medico": {
+                "id": "6a2c749f159144e92f327a62",
+                "nombre": "Dr. Roberto Gómez",
+                "especialidades": [
+                    "6a2c749f159144e92f327a37",
+                    "6a2c749f159144e92f327a38"
+                ]
+            },
+            "especialidad": {
+                "id": "6a2c749f159144e92f327a37",
+                "nombre": "Cardiología",
+                "duracionTurnoEnMins": 30,
+                "costoConsulta": 5000
+            },
+            "practica": {
+                "id": "6a2c749f159144e92f327a3a",
+                "codigo": "PR-ECG-01",
+                "nombre": "Electrocardiograma",
+                "duracionTurnoEnMins": 15,
+                "costo": 2000
+            },
+            "sede": {
+                "id": "6a2c749f159144e92f327a3e",
+                "nombre": "Sede Centro",
+                "direccion": "Av. Corrientes 1234, CABA"
+            },
+            "fecha": "2026-06-12T21:35:35.678Z",
+            "estado": "RESERVADO",
+            "cobertura": "PARCIAL",
+            "montoAPagar": 2000
+        },
+        {
+            "turnoId": "6a2c749f159144e92f327a6f",
+            "medico": {
+                "id": "6a2c749f159144e92f327a62",
+                "nombre": "Dr. Roberto Gómez",
+                "especialidades": [
+                    "6a2c749f159144e92f327a37",
+                    "6a2c749f159144e92f327a38"
+                ]
+            },
+            "especialidad": {
+                "id": "6a2c749f159144e92f327a37",
+                "nombre": "Cardiología",
+                "duracionTurnoEnMins": 30,
+                "costoConsulta": 5000
+            },
+            "practica": {
+                "id": "6a2c749f159144e92f327a3b",
+                "codigo": "PR-ECO-02",
+                "nombre": "Ecocardiograma",
+                "duracionTurnoEnMins": 45,
+                "costo": 10000
+            },
+            "sede": {
+                "id": "6a2c749f159144e92f327a3e",
+                "nombre": "Sede Centro",
+                "direccion": "Av. Corrientes 1234, CABA"
+            },
+            "fecha": "2026-06-12T22:35:35.680Z",
+            "estado": "REALIZADO",
+            "cobertura": "PARCIAL",
+            "montoAPagar": 10000
+        },
+        {
+            "turnoId": "6a2c749f159144e92f327a70",
+            "medico": {
+                "id": "6a2c749f159144e92f327a62",
+                "nombre": "Dr. Roberto Gómez",
+                "especialidades": [
+                    "6a2c749f159144e92f327a37",
+                    "6a2c749f159144e92f327a38"
+                ]
+            },
+            "especialidad": {
+                "id": "6a2c749f159144e92f327a37",
+                "nombre": "Cardiología",
+                "duracionTurnoEnMins": 30,
+                "costoConsulta": 5000
+            },
+            "practica": null,
+            "sede": {
+                "id": "6a2c749f159144e92f327a3f",
+                "nombre": "Sede Norte",
+                "direccion": "Av. Cabildo 4567, CABA"
+            },
+            "fecha": "2026-06-12T23:05:35.681Z",
+            "estado": "CANCELADO",
+            "cobertura": "SIN_COBERTURA",
+            "montoAPagar": 5000
+        },
+        {
+            "turnoId": "6a2c749f159144e92f327a71",
+            "medico": {
+                "id": "6a2c749f159144e92f327a62",
+                "nombre": "Dr. Roberto Gómez",
+                "especialidades": [
+                    "6a2c749f159144e92f327a37",
+                    "6a2c749f159144e92f327a38"
+                ]
+            },
+            "especialidad": {
+                "id": "6a2c749f159144e92f327a37",
+                "nombre": "Cardiología",
+                "duracionTurnoEnMins": 30,
+                "costoConsulta": 5000
+            },
+            "practica": null,
+            "sede": {
+                "id": "6a2c749f159144e92f327a3e",
+                "nombre": "Sede Centro",
+                "direccion": "Av. Corrientes 1234, CABA"
+            },
+            "fecha": "2026-06-13T14:00:00.000Z",
+            "estado": "CONFIRMADO",
+            "cobertura": "SIN_COBERTURA",
+            "montoAPagar": 5000
+        },
+        {
+            "turnoId": "6a2c749f159144e92f327a72",
+            "medico": {
+                "id": "6a2c749f159144e92f327a62",
+                "nombre": "Dr. Roberto Gómez",
+                "especialidades": [
+                    "6a2c749f159144e92f327a37",
+                    "6a2c749f159144e92f327a38"
+                ]
+            },
+            "especialidad": {
+                "id": "6a2c749f159144e92f327a37",
+                "nombre": "Cardiología",
+                "duracionTurnoEnMins": 30,
+                "costoConsulta": 5000
+            },
+            "practica": null,
+            "sede": {
+                "id": "6a2c749f159144e92f327a3e",
+                "nombre": "Sede Centro",
+                "direccion": "Av. Corrientes 1234, CABA"
+            },
+            "fecha": "2026-06-13T14:00:00.000Z",
+            "estado": "CANCELADO",
+            "cobertura": "SIN_COBERTURA",
+            "montoAPagar": 5000
+        },
+        {
+            "turnoId": "6a2c749f159144e92f327a73",
+            "medico": {
+                "id": "6a2c749f159144e92f327a62",
+                "nombre": "Dr. Roberto Gómez",
+                "especialidades": [
+                    "6a2c749f159144e92f327a37",
+                    "6a2c749f159144e92f327a38"
+                ]
+            },
+            "especialidad": {
+                "id": "6a2c749f159144e92f327a38",
+                "nombre": "Pediatría",
+                "duracionTurnoEnMins": 20,
+                "costoConsulta": 3500
+            },
+            "practica": null,
+            "sede": {
+                "id": "6a2c749f159144e92f327a3e",
+                "nombre": "Sede Centro",
+                "direccion": "Av. Corrientes 1234, CABA"
+            },
+            "fecha": "2026-06-13T14:00:00.000Z",
+            "estado": "RESERVADO",
+            "cobertura": "SIN_COBERTURA",
+            "montoAPagar": 5000
+        },
+        {
+            "turnoId": "6a2c749f159144e92f327a74",
+            "medico": {
+                "id": "6a2c749f159144e92f327a62",
+                "nombre": "Dr. Roberto Gómez",
+                "especialidades": [
+                    "6a2c749f159144e92f327a37",
+                    "6a2c749f159144e92f327a38"
+                ]
+            },
+            "especialidad": {
+                "id": "6a2c749f159144e92f327a38",
+                "nombre": "Pediatría",
+                "duracionTurnoEnMins": 20,
+                "costoConsulta": 3500
+            },
+            "practica": null,
+            "sede": {
+                "id": "6a2c749f159144e92f327a3e",
+                "nombre": "Sede Centro",
+                "direccion": "Av. Corrientes 1234, CABA"
+            },
+            "fecha": "2026-06-13T14:00:00.000Z",
+            "estado": "REALIZADO",
+            "cobertura": "SIN_COBERTURA",
+            "montoAPagar": 5000
+        }
+    ],
+    "total": 7,
+    "page": 1,
+    "limit": 10
+}

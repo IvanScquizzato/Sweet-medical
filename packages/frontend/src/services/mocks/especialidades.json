@@ -1,0 +1,5 @@
+[
+  { "id": 1, "nombre": "Cardiología", "duracionTurnoEnMins": 30, "costoConsulta": 15000, "activo": true },
+  { "id": 2, "nombre": "Pediatría", "duracionTurnoEnMins": 20, "costoConsulta": 12000, "activo": true },
+  { "id": 3, "nombre": "Dermatología", "duracionTurnoEnMins": 15, "costoConsulta": 18000, "activo": false }
+]

@@ -1,0 +1,42 @@
+.historial-turnos-container {
+    padding: 24px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.historial-turnos-container h1 {
+    margin-bottom: 24px;
+    font-size: 28px;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.turnos-list {
+    width: 100%;
+    animation: fadeIn 0.3s ease-in;
+}
+
+.mensaje-sin-turnos {
+    text-align: center;
+    width: 100%;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .historial-turnos-container {
+        padding: 16px;
+    }
+    
+    .historial-turnos-container h1 {
+        font-size: 24px;
+    }
+}

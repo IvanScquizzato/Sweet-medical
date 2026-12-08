@@ -1,0 +1,5 @@
+[
+  { "id": 1, "servicioId": 1, "tipoServicio": "especialidad", "diaSemana": "Lunes", "horaDesde": "09:00", "horaHasta": "13:00" },
+  { "id": 2, "servicioId": 1, "tipoServicio": "especialidad", "diaSemana": "Miércoles", "horaDesde": "14:00", "horaHasta": "18:00" },
+  { "id": 3, "servicioId": 1, "tipoServicio": "practica", "diaSemana": "Viernes", "horaDesde": "10:00", "horaHasta": "12:00" }
+]

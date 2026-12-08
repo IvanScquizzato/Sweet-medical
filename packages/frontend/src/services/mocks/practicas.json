@@ -1,0 +1,5 @@
+[
+  { "id": 1, "codigo": "PR-001", "nombre": "Radiografía de Tórax", "duracionTurnoEnMins": 15, "costo": 8000, "activo": true },
+  { "id": 2, "codigo": "PR-002", "nombre": "Ecografía Abdominal", "duracionTurnoEnMins": 30, "costo": 12000, "activo": true },
+  { "id": 3, "codigo": "PR-003", "nombre": "Extracción de Sangre", "duracionTurnoEnMins": 10, "costo": 5000, "activo": false }
+]
